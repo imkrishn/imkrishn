@@ -1,17 +1,17 @@
 {
   "username": "imkrishn",
-  "generated_at": "2026-12-22T08:38:31Z",
+  "generated_at": "2026-12-23T08:32:05Z",
   "range": {
     "start": "2025-12-21",
-    "end": "2026-12-22"
+    "end": "2026-12-23"
   },
   "total_contributions": 1014,
   "active_days": 233,
   "avg_per_active_day": 4.4,
   "current_streak": {
-    "length": 3,
-    "start": "2026-12-19",
-    "end": "2026-12-21"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 76,
@@ -1543,6 +1543,10 @@
     },
     {
       "date": "2026-12-22",
+      "count": 0
+    },
+    {
+      "date": "2026-12-23",
       "count": 0
     }
   ]
